@@ -1,0 +1,127 @@
+[
+  {
+    "instruction": "Explain the concept of business.",
+    "input": "",
+    "output": "A business is an organization that provides goods or services to customers in exchange for money and aims to earn profit or fulfill a specific purpose."
+  },
+  {
+    "instruction": "Who is an entrepreneur?",
+    "input": "",
+    "output": "An entrepreneur is a person who starts, manages, and takes the financial risks of a business venture."
+  },
+  {
+    "instruction": "Why is a business plan important?",
+    "input": "",
+    "output": "A business plan provides a roadmap for achieving business goals, attracting investors, and managing operations effectively."
+  },
+  {
+    "instruction": "What is the primary objective of marketing?",
+    "input": "",
+    "output": "The primary objective of marketing is to identify customer needs and satisfy them through products or services while generating profit."
+  },
+  {
+    "instruction": "Define accounting.",
+    "input": "",
+    "output": "Accounting is the process of recording, classifying, summarizing, and reporting financial transactions."
+  },
+  {
+    "instruction": "What is a balance sheet?",
+    "input": "",
+    "output": "A balance sheet is a financial statement that shows a company's assets, liabilities, and owner's equity at a specific point in time."
+  },
+  {
+    "instruction": "What is business capital?",
+    "input": "",
+    "output": "Business capital refers to the financial resources used to start, operate, and expand a business."
+  },
+  {
+    "instruction": "What are equity shares?",
+    "input": "",
+    "output": "Equity shares represent ownership in a company and give shareholders voting rights and a share in profits."
+  },
+  {
+    "instruction": "How is profit calculated?",
+    "input": "",
+    "output": "Profit is calculated by subtracting total expenses from total revenue."
+  },
+  {
+    "instruction": "What is a sole proprietorship?",
+    "input": "",
+    "output": "A sole proprietorship is a business owned and managed by one individual who bears all profits and losses."
+  },
+  {
+    "instruction": "What is partnership in business?",
+    "input": "",
+    "output": "A partnership is a business owned and operated by two or more people who share profits, losses, and responsibilities."
+  },
+  {
+    "instruction": "What is a company?",
+    "input": "",
+    "output": "A company is a legal business entity formed by individuals to conduct commercial activities."
+  },
+  {
+    "instruction": "What are business ethics?",
+    "input": "",
+    "output": "Business ethics are moral principles and values that guide the behavior and decisions of businesses."
+  },
+  {
+    "instruction": "What is inventory?",
+    "input": "",
+    "output": "Inventory refers to the goods and materials a business holds for sale or production."
+  },
+  {
+    "instruction": "What is customer satisfaction?",
+    "input": "",
+    "output": "Customer satisfaction measures how well a company's products or services meet or exceed customer expectations."
+  },
+  {
+    "instruction": "What is market research?",
+    "input": "",
+    "output": "Market research is the process of collecting and analyzing information about customers, competitors, and market conditions."
+  },
+  {
+    "instruction": "What is branding?",
+    "input": "",
+    "output": "Branding is the process of creating a unique identity, image, and reputation for a product or business."
+  },
+  {
+    "instruction": "What is business risk?",
+    "input": "",
+    "output": "Business risk is the possibility of financial loss or failure due to uncertainties in business operations."
+  },
+  {
+    "instruction": "What is e-commerce?",
+    "input": "",
+    "output": "E-commerce is the buying and selling of goods and services over the internet."
+  },
+  {
+    "instruction": "What is leadership in business?",
+    "input": "",
+    "output": "Leadership is the ability to guide, motivate, and influence people to achieve business objectives."
+  },
+  {
+    "instruction": "What is human resource management?",
+    "input": "",
+    "output": "Human resource management is the process of recruiting, training, managing, and developing employees."
+  },
+  {
+    "instruction": "What is financial management?",
+    "input": "",
+    "output": "Financial management involves planning, organizing, directing, and controlling a company's financial resources."
+  },
+  {
+    "instruction": "What is a startup?",
+    "input": "",
+    "output": "A startup is a newly established business designed to develop innovative products or services with growth potential."
+  },
+  {
+    "instruction": "What is business communication?",
+    "input": "",
+    "output": "Business communication is the exchange of information within and outside an organization to achieve business goals."
+  },
+  {
+    "instruction": "What is corporate social responsibility?",
+    "input": "",
+    "output": "Corporate social responsibility is a company's commitment to operate ethically while contributing to society and protecting the environment."
+  }
+]

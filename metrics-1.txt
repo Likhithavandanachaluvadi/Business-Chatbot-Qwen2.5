@@ -1,0 +1,7 @@
+Average BLEU      : 0.0946
+Average ROUGE-1   : 0.3905
+Average ROUGE-2   : 0.1821
+Average ROUGE-L   : 0.3527
+BERT Precision    : 0.8934
+BERT Recall       : 0.9128
+BERT F1           : 0.9028
